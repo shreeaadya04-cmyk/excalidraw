@@ -1,0 +1,159 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: #f8f6f0;
+  color: #222;
+}
+
+.main {
+  height: 100vh;
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+}
+
+.header {
+  height: 52px;
+  padding: 0 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 18px;
+  font-weight: bold;
+  color: #222;
+}
+
+.project-links {
+  display: flex;
+  gap: 16px;
+}
+
+.project-links a {
+  text-decoration: none;
+  color: #2563eb;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.tool-bar {
+  position: absolute;
+  top: 58px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10;
+
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 14px;
+  padding: 8px;
+
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+button {
+  border: none;
+  background: #f1f1f1;
+  padding: 9px 12px;
+  border-radius: 9px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button:hover {
+  background: #e3e3e3;
+}
+
+button.active {
+  background: #1e1e1e;
+  color: white;
+}
+
+.danger {
+  background: #ffe2e2;
+  color: #b42318;
+}
+
+.danger:hover {
+  background: #ffd1d1;
+}
+
+.small-line {
+  width: 1px;
+  height: 28px;
+  background: #ddd;
+}
+
+#colorPicker {
+  width: 34px;
+  height: 34px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.size-box {
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+#sizePicker {
+  width: 80px;
+}
+
+.canvas-area {
+  height: calc(100vh - 92px);
+  margin: 0 14px 10px 14px;
+  border-radius: 18px;
+  overflow: hidden;
+  background: #fbfaf7;
+  border: 1px solid #ddd;
+}
+
+canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+  cursor: crosshair;
+}
+
+.bottom-info {
+  height: 30px;
+  padding: 0 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 13px;
+  color: #666;
+}
+
+@media (max-width: 850px) {
+  .tool-bar {
+    width: 94%;
+    overflow-x: auto;
+    left: 3%;
+    transform: none;
+    justify-content: flex-start;
+  }
+
+  button {
+    white-space: nowrap;
+  }
+
+  .bottom-info {
+    font-size: 12px;
+  }
+}

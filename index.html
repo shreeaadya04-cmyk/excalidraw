@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Excalidraw Application</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="main">
+
+    <div class="header">
+      <div class="logo">Excalidraw</div>
+    </div>
+
+    <div class="tool-bar">
+      <button class="tool active" data-tool="pencil">✏️ Draw</button>
+      <button class="tool" data-tool="rect">▭ Rect</button>
+      <button class="tool" data-tool="circle">◯ Circle</button>
+      <button class="tool" data-tool="line">╱ Line</button>
+      <button class="tool" data-tool="arrow">→ Arrow</button>
+      <button class="tool" data-tool="text">T Text</button>
+
+      <span class="small-line"></span>
+
+      <input type="color" id="colorPicker" value="#1e1e1e" />
+
+      <label class="size-box">
+        Size
+        <input type="range" id="sizePicker" min="1" max="12" value="3" />
+      </label>
+
+      <span class="small-line"></span>
+
+      <button id="undoBtn">↶ Undo</button>
+      <button id="redoBtn">↷ Redo</button>
+      <button id="clearBtn" class="danger">Clear</button>
+    </div>
+
+    <div class="canvas-area">
+      <canvas id="board"></canvas>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
